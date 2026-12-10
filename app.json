@@ -8,7 +8,11 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.veresiyedefteri.app"
+      "bundleIdentifier": "com.tbsarikaya.veresiyedefteri",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "buildNumber": "1"
     },
     "android": {
       "adaptiveIcon": {
@@ -18,12 +22,19 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.veresiyedefteri.app"
+      "package": "com.tbsarikaya.veresiyedefteri",
+      "versionCode": 1
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "primaryColor": "#0F766E",
-    "backgroundColor": "#F5F5F4"
+    "backgroundColor": "#F5F5F4",
+    "owner": "tbsarikaya",
+    "extra": {
+      "eas": {
+        "projectId": "fbe071b6-c059-492a-ad25-6ac899040b09"
+      }
+    }
   }
 }
