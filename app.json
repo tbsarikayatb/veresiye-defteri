@@ -8,7 +8,7 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.ubmobile.veresiyedefteri",
+      "bundleIdentifier": "com.ubstudio.veresiyedefteri",
       "config": {
         "usesNonExemptEncryption": false
       },
@@ -22,7 +22,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.ubmobile.veresiyedefteri",
+      "package": "com.ubstudio.veresiyedefteri",
       "versionCode": 1
     },
     "web": {
