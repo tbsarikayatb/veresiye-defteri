@@ -30,4 +30,4 @@ Bu politika güncellenirse yeni sürüm bu sayfada yayınlanır.
 
 ## İletişim
 
-Sorularınız için: E_POSTA_ADRESI
+Sorularınız için: umutozdemirli.uo@gmail.com
